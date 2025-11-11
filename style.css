@@ -1,0 +1,73 @@
+/* /* @import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sigmar+One&display=swap'); 
+@import url('https://fonts.googleapis.com/css2?family=Oi&family=Sigmar+One&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Oi&family=Ruslan+Display&family=Sigmar+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sigmar One", "Ruslan Display", sans-serif;
+    /* font-family: "Momo Trust Display", sans-serif; */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    background: linear-gradient(-45deg, #ff85f5, #97dcff, #9fff9f, #ffd16e);
+    background-size: 400% 400%;
+    animation: gradientFlow 12s ease infinite;
+}
+
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#cat,
+#dog,
+#advice {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 20px 5px;
+    padding: 20px;
+    max-width: 400px;
+    transition: transform 0.3s ease;
+}
+
+#cat:hover,
+#dog:hover,
+#advice:hover {
+    transform: scale(1.02);
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+h3 {
+    margin-bottom: 10px;
+    color: #444;
+}
+
+p {
+    font-style: italic;
+    color: #666;
+}
